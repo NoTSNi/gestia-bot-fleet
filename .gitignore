@@ -1,0 +1,7 @@
+# Instancias generadas y secretos nunca van a git
+out/
+.env
+*.env
+!*.env.example
+__pycache__/
+*.pyc
